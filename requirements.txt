@@ -257,7 +257,7 @@ langchain-core==0.3.64
     #   langgraph-prebuilt
 langchain-experimental==0.3.4
     # via agents (pyproject.toml)
-langchain-openai==0.3.21
+langchain-openai==1.1.14
     # via agents (pyproject.toml)
 langchain-text-splitters==0.3.8
     # via langchain
