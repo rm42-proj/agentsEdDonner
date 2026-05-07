@@ -282,7 +282,7 @@ langsmith==0.3.45
     #   langchain-core
 lazy-object-proxy==1.11.0
     # via openapi-spec-validator
-lxml==5.4.0
+lxml==6.1.0
     # via
     #   agents (pyproject.toml)
     #   readabilipy
