@@ -475,7 +475,7 @@ pypdf2==3.0.1
     # via agents (pyproject.toml)
 python-dateutil==2.9.0.post0
     # via pandas
-python-dotenv==1.1.0
+python-dotenv==1.2.2
     # via
     #   agents (pyproject.toml)
     #   mcp
