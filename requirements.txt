@@ -274,7 +274,7 @@ langgraph-prebuilt==0.2.2
     # via langgraph
 langgraph-sdk==0.1.70
     # via langgraph
-langsmith==0.3.45
+langsmith==0.8.0
     # via
     #   agents (pyproject.toml)
     #   langchain
