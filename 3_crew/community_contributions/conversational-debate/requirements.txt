@@ -211,7 +211,7 @@ jsonschema-specifications==2025.4.1
     # via jsonschema
 kubernetes==33.1.0
     # via chromadb
-litellm==1.72.6
+litellm==1.84.0
     # via crewai
 markdown==3.8.2
     # via
