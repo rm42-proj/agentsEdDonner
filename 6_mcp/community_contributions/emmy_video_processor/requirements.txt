@@ -1,6 +1,6 @@
 # Core dependencies
 fastmcp==0.3.0
-gradio==4.44.0
+gradio==6.15.0
 
 # FFmpeg wrapper (provides nice Python interface)
 ffmpeg-python==0.2.0
