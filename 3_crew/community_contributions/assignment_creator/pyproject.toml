@@ -6,7 +6,7 @@ authors = [{ name = "Your Name", email = "you@example.com" }]
 requires-python = ">=3.10,<3.14"
 dependencies = [
     "crewai[tools,azure-ai-inference]==1.9.3",
-    "litellm==1.73.0",
+    "litellm==1.84.0",
     "crewai[ollama]==1.9.3",
     "sendgrid==6.12.5"
 ]
