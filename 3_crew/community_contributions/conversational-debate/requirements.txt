@@ -195,7 +195,7 @@ jiter==0.10.0
     # via
     #   instructor
     #   openai
-json-repair==0.25.2
+json-repair==0.60.1
     # via crewai
 json5==0.12.0
     # via crewai
